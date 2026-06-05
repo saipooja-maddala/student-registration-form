@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <h1>STUDENT REGISTRATION FORM</h1>
+    <form action="submit-form" method="post" name="student-form">
+        <label for="firstname">FIRST NAME:</label>
+        <input type="text" id="firstname" name="firstname" placeholder="Enter your name" maxlength="30" required><br>
+        
+        <label for="lastname">LAST NAME:</label>
+        <input type="text" id="lastname" name="lastname" placeholder="Enter your last name" maxlength="30" required><br>
+        
+        <label for="dob">DATE OF BIRTH:</label>
+        <input type="date" id="dob" name="dob"><br>
+        
+        <label for="email">EMAIL:</label>
+        <input type="email" id="email" name="email" placeholder="example@gmail.com" required><br>
+
+        <label for="mobilenumber">MOBILE NUMBER:</label>
+        <input type="tel" pattern="[6-9][0-9]{9}" id="mobilenumber" name="mobilenumber" placeholder="Enter your number" required><br>
+        
+        <label>GENDER:</label>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">MALE</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br>
+        
+        <label for="address">ADDRESS:</label>
+        <textarea id="address" name="address" rows="4" cols="40" placeholder="Enter your address"></textarea><br>
+        
+        <label for="city">CITY:</label>
+        <input type="text" id="city" name="city" required><br>
+        
+        <label for="pincode">PINCODE:</label>
+        <input type="text" pattern="[1-9][0-9]{5}" id="pincode" name="pincode" required><br>
+        
+        <label for="state">STATE:</label>
+        <input type="text" id="state" name="state" required><br>
+        
+        <label for="country">COUNTRY:</label>
+        <select id="country" name="country" required>
+            <option value="">Select</option>
+            <option value="US">United States</option>
+            <option value="UK">United Kingdom</option>
+            <option value="In">India</option>
+            <option value="Au">Australia</option>
+        </select><br>
+        
+        <label>HOBBIES:</label>
+        <input type="checkbox" id="drawing" name="hobbies" value="Drawing">
+        <label for="drawing">Drawing</label>
+        <input type="checkbox" id="singing" name="hobbies" value="singing">
+        <label for="singing">Singing</label>
+        <input type="checkbox" id="dancing" name="hobbies" value="dancing">
+        <label for="dancing">Dancing</label>
+        <input type="checkbox" id="sketching" name="hobbies" value="sketching">
+        <label for="sketching">Sketching</label>
+        <input type="checkbox" id="others" name="hobbies" value="others">
+        <label for="others">Others</label>
+        <input type="text" id="others_text" name="others_text" placeholder="Specify"><br>
+
+        <label>QUALIFICATION:</label>
+        <table border="1">
+            <tr>
+                <th>Sl.No.</th>
+                <th>Examination</th>
+                <th>Board</th>
+                <th>Percentage</th>
+                <th>Year of Passing</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Class X</td>
+                <td><input type="text" name="board_x"></td>
+                <td><input type="text" name="percent_x"></td>
+                <td><input type="text" name="year_x"></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Class XII</td>
+                <td><input type="text" name="board_xii"></td>
+                <td><input type="text" name="percent_xii"></td>
+                <td><input type="text" name="year_xii"></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Graduation</td>
+                <td><input type="text" name="board_grad"></td>
+                <td><input type="text" name="percent_grad"></td>
+                <td><input type="text" name="year_grad"></td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Masters</td>
+                <td><input type="text" name="board_masters"></td>
+                <td><input type="text" name="percent_masters"></td>
+                <td><input type="text" name="year_masters"></td>
+            </tr>
+        </table><br>
+
+        <label>COURSES APPLIED FOR:</label><br>
+        <input type="radio" id="bca" name="course" value="bca">
+        <label for="bca">BCA</label>
+        <input type="radio" id="bcom" name="course" value="bcom">
+        <label for="bcom">BCOM</label>
+        <input type="radio" id="bsc" name="course" value="bsc">
+        <label for="bsc">BSc</label>
+        <input type="radio" id="bba" name="course" value="bba">
+        <label for="bba">BBA</label><br><br>
+        
+        <input type="submit" value="SUBMIT">
+        <input type="reset" value="RESET">
+    </form>
+</body>
+</html>
